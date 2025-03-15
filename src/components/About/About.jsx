@@ -1,9 +1,18 @@
 import { Link } from 'react-router-dom';
+
+import { useSectionInView } from '../../lib/hooks';
+
 import css from './About.module.css';
 
 export const About = () => {
+    const { ref } = useSectionInView("About", 0.75); // Ref for nav bar highlight(custom hook)
+
     return (
-        <section id='about' className={css.about}>
+        <section
+            id='about'
+            ref={ref}
+            className={css.about}
+        >
             <h2 className={css.title}>ABOUT</h2>
 
             <div className={css.content}>

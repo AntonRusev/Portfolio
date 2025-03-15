@@ -2,6 +2,8 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import emailjs from '@emailjs/browser';
 
+import { useSectionInView } from '../../lib/hooks';
+
 import { Modal } from '../Modal/Modal';
 
 import css from './Contact.module.css';
@@ -21,6 +23,8 @@ export const Contact = () => {
     const [modalActive, setModalActive] = useState(false);
 
     const form = useRef();
+
+    const { ref } = useSectionInView("Contact", 0.75); // Ref for nav bar highlight(custom hook)
 
     useEffect(() => {
         if (formErrors.username || formErrors.email || formErrors.message) {
@@ -99,7 +103,11 @@ export const Contact = () => {
     };
 
     return (
-        <section id="contact" className={css.contact} >
+        <section
+            id="contact"
+            ref={ref}
+            className={css.contact}
+        >
             <h2 id="contact-me" className={css.title}>CONTACT</h2>
 
             <div className={css.content}>
@@ -122,7 +130,7 @@ export const Contact = () => {
                     <p><Link to="https://github.com/AntonRusev" target="_blank"><i className={`${css.github} fa-brands fa-github`}></i></Link></p>
                     <p><Link to="https://www.linkedin.com/in/anton-rusev-9861a5277/" target="_blank"><i className={`${css.linkedin} fa-brands fa-linkedin`}></i></Link></p>                </div>
             </div>
-            
+
             <p className={css['made-by']}>Designed and hand-coded by Anton Rusev. Year 2023.</p>
         </section>
     );

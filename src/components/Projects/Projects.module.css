@@ -3,7 +3,7 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    min-height: 330vh;
+    min-height: 100vh;
 }
 
 .content {
@@ -17,7 +17,6 @@
     color: black;
     font-size: 1.3rem;
     margin-top: -8rem;
-
     letter-spacing: 2px;
     font-size: 1.3rem;
     color: whitesmoke;
@@ -41,15 +40,6 @@
         opacity: 1;
     }
 }
-
-.subtitle {
-    color: whitesmoke;
-    text-align: center;
-    margin: 2rem 2rem;
-    font-weight: 100;
-    letter-spacing: 1px;
-}
-
 /* MEDIA QUERIES FOR RESPONSIVE DESIGN */
 
 @media screen and (min-width: 600px) {

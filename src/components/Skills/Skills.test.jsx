@@ -1,6 +1,6 @@
 import { render, screen } from "@testing-library/react";
 
-import { Toolbox } from "./Toolbox";
+import { Toolbox } from "./Skills";
 
 describe('Testing the Home Component', () => {
     test('shows children', () => {
