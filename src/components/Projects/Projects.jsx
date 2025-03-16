@@ -1,8 +1,7 @@
 import { useSectionInView } from '../../lib/hooks';
 
 import { Card } from '../Card/Card';
-
-import { projectsList } from '../../assets/projectsList';
+import Carousel from '../Carousel/Carousel';
 
 import css from './Projects.module.css';
 
@@ -18,7 +17,8 @@ export const Projects = () => {
 
             <h2 id="my-projects" className={css.title}>PROJECTS</h2>
             <div className={css.content}>
-                {projectsList.map(x => <Card key={x.link} props={x} />)}
+                <Carousel />
+                {/* {projectsList.map(x => <Card key={x.link} props={x} />)} */}
             </div>
         </section>
     );
