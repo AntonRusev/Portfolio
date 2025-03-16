@@ -3,22 +3,27 @@ export const links = [
     {
       name: "Intro",
       hash: "/#intro",
+      color: "#03e9f4",
     },
     {
       name: "About",
       hash: "/#about",
+      color: "#404bbf",
     },
     {
       name: "Skills",
       hash: "/#skills",
+      color: "#ff1111",
     },
     {
       name: "Projects",
       hash: "/#projects",
+      color: "#ffe81b",
     },
     {
       name: "Contact",
       hash: "/#contact",
+      color: "#c20bcd",
     },
   ];
 

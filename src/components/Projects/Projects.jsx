@@ -14,11 +14,15 @@ export const Projects = () => {
             ref={ref}
             className={css.projects}
         >
+            {/* Background */}
+            <div className={css.background}></div>
 
+            {/* Title */}
             <h2 id="my-projects" className={css.title}>PROJECTS</h2>
+
+            {/* Carousel */}
             <div className={css.content}>
                 <Carousel />
-                {/* {projectsList.map(x => <Card key={x.link} props={x} />)} */}
             </div>
         </section>
     );

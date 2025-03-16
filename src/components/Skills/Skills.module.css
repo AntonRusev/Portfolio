@@ -8,6 +8,16 @@
     min-height: 100vh;
 }
 
+.background {
+    position: absolute;
+    width: 100%;
+    max-width: 102rem;
+    gap: 2rem;
+    clip-path: polygon(0% 0%, 0% 100%, 10% 100%, 10% 10%, 90% 10%, 90% 90%, 10% 90%, 0% 100%, 100% 100%, 100% 0%);
+    background-image: linear-gradient(89.7deg, rgba(255, 17, 17, 0.61) 13%, rgba(255, 183, 27, 0.31) 100.1%);
+    min-height: 100vh;
+}
+
 .pyramid-row {
     display: flex;
     flex-wrap: wrap;

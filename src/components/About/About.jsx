@@ -13,8 +13,13 @@ export const About = () => {
             ref={ref}
             className={css.about}
         >
+            {/* Background */}
+            <div className={css.background}></div>
+
+            {/* Title */}
             <h2 className={css.title}>ABOUT</h2>
 
+            {/* Description */}
             <div className={css.content}>
                 <div className={css.info}>
                     <div className={css['info-short']}>
@@ -24,14 +29,14 @@ export const About = () => {
                     </div>
                 </div>
 
+                {/* Picture */}
                 <div className={css.pic}>
                     <img src="https://avatars.githubusercontent.com/u/102323013?v=4" alt="" />
                 </div>
             </div>
 
-            <p>
-                <Link to="/info" className={css.button}>Learn More</Link>
-            </p>
+            {/* Link */}
+            <Link to="/info" className={css.button}>Learn More</Link>
         </section>
     );
 };

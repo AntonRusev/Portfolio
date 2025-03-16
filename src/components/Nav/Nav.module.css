@@ -55,12 +55,12 @@ ul {
 
 .list a {
     text-decoration: none;
-    color: #03e9f4;
+    color: var(--customColor);
 }
 
 .mobile-list a {
     text-decoration: none;
-    color: #03e9f4;
+    color: var(--customColor);
 }
 
 li {
@@ -82,15 +82,15 @@ li {
 .active {
     color: #fff;
     text-shadow:
-        -1px -1px 0 #03e9f4,
-        1px -1px 0 #03e9f4,
-        -1px 1px 0 #03e9f4,
-        1px 1px 0 #03e9f4;
-    background: #03e9f4;
-    box-shadow: 0 0 5px #03e9f4,
-        0 0 25px #03e9f4,
-        0 0 50px #03e9f4,
-        0 0 100px #03e9f4;
+        -1px -1px 0 var(--customColor),
+        1px -1px 0 var(--customColor),
+        -1px 1px 0 var(--customColor),
+        1px 1px 0 var(--customColor);
+    background: var(--customColor);
+    box-shadow: 0 0 5px var(--customColor),
+        0 0 25px var(--customColor),
+        0 0 50px var(--customColor),
+        0 0 100px var(--customColor);
 }
 
 .active a {
@@ -137,7 +137,7 @@ li {
 
     .list a {
         text-decoration: none;
-        color: #03e9f4;
+        color: var(--customColor);
     }
 
     li {
@@ -157,7 +157,7 @@ li {
             1px 1px 0 black;
     }
 
-    .active {
+    /* .active {
         color: #fff;
         text-shadow:
             -1px -1px 0 #03e9f4,
@@ -169,7 +169,7 @@ li {
             0 0 25px #03e9f4,
             0 0 50px #03e9f4,
             0 0 100px #03e9f4;
-    }
+    } */
 
     .active a {
         color: #fff;

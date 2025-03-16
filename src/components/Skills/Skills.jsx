@@ -27,8 +27,13 @@ export const Toolbox = () => {
             ref={ref}
             className={css.skills}
         >
+            {/* Background */}
+            <div className={css.background}></div>
+
+            {/* Heading */}
             <p className={css.subtitle}>Some of the tools and technologies that I've used in my projects:</p>
 
+            {/* Pyramid */}
             <div>
                 {rows.map((row, i) => (
                     <ul key={i} className={css['pyramid-row']}>
