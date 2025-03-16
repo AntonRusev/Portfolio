@@ -57,3 +57,22 @@ export const links = [
         style: 'odd',
     },
 ];
+
+// List for the Skills section
+export const skills = [
+  "JavaScript",
+  "React",
+  "Tailwind CSS",
+  "RTK Query",
+  "Git",
+  "Redux Toolkit",
+  "Responsive Design",
+  "C#",
+  "ASP.NET",
+  "Next.js",
+  "Docker",
+  "TypeScript",
+  "SignalR",
+  "PostgreSQL",
+  "Framer Motion",
+];
