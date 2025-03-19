@@ -15,7 +15,7 @@ export const Projects = () => {
             className={css.projects}
         >
             {/* Background */}
-            <div className={css.background}></div>
+            {/* <div className={css.background}></div> */}
 
             {/* Title */}
             <h2 id="my-projects" className={css.title}>PROJECTS</h2>
