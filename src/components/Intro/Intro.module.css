@@ -4,20 +4,23 @@
     flex-direction: column;
     justify-content: flex-start;
     align-items: center;
-    /* background: rgb(34, 193, 195); */
-    background: linear-gradient(0deg, rgba(34, 193, 195, 1) 0%, rgba(14, 23, 36, 0.8112969871542367) 90%);
+    gap: 2rem;
     color: #03e9f4;
     height: 100vh;
-    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 50%);
-    padding-top: 10rem;
 }
 
-/* .greet {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    margin-top: 12rem;
-} */
+.background {
+    position: absolute;
+    width: 100%;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 50%);
+    background: linear-gradient(0deg, rgba(34, 193, 195, 1) 0%, rgba(14, 23, 36, 0.8112969871542367) 90%);
+    min-height: 100vh;
+}
+
+.greet {
+    padding-top: 5rem;
+    z-index: 1;
+}
 
 .greet-text {
     text-align: end;

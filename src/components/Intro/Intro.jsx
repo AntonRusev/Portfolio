@@ -2,9 +2,10 @@ import { motion } from 'framer-motion';
 
 import { useSectionInView } from '../../lib/hooks';
 import { introLines } from '../../lib/data';
-import { listFadeInAnimationVariant,
+import {
+    listFadeInAnimationVariant,
     backgroundFadeInAnimationVariant
- } from '../../lib/animations';
+} from '../../lib/animations';
 
 import css from './Intro.module.css';
 
@@ -16,16 +17,22 @@ export const Intro = () => {
             id="intro"
             ref={ref}
             className={css.intro}
-            variants={backgroundFadeInAnimationVariant}
-            initial="initial"
-            whileInView="animate"
-            viewport={{
-                once: true
-            }}
-        > {/* Framer Motion animated element */}
+        >
+            {/* Background */}
+            {/* Framer Motion animated elements */}
+            <motion.div
+                className={css.background}
+                variants={backgroundFadeInAnimationVariant}
+                initial="initial"
+                whileInView="animate"
+                viewport={{
+                    once: true
+                }}
+            >
+            </motion.div>
 
             <div className={css.greet}>
-                {/* Framer Motion animated element */}
+                {/* Framer Motion animated elements */}
                 {introLines.map((line, index) => (
                     <motion.p
                         key={index}

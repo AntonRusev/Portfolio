@@ -1,9 +1,9 @@
 // Animation variants to be used by Framer Motion
 
-export const headingFadeInAnimationVariant = {
+export const buttonFadeInAnimationVariant = {
     initial: {
         opacity: 0,
-        x: -100,
+        x: 150,
     },
     animate: () => ({
         opacity: 1,
@@ -17,13 +17,13 @@ export const headingFadeInAnimationVariant = {
 export const titleFadeInAnimationVariant = {
     initial: {
         opacity: 0,
-        x: 50,
+        x: -150,
     },
     animate: () => ({
         opacity: 1,
         x: 0,
         transition: {
-            delay: 0.05
+            delay: 0.5
         }
     })
 };
@@ -51,7 +51,7 @@ export const skillsFadeInAnimationVariant = {
         opacity: 1,
         y: 0,
         transition: {
-            delay: index * 0.05
+            delay: index * 0.1
         }
     })
 };
@@ -96,7 +96,7 @@ export const backgroundFadeInAnimationVariant = {
         opacity: 1,
         transition: {
             type: "tween",
-            duration: 1.4,
+            duration: 2,
         }
     })
 };
@@ -110,7 +110,22 @@ export const textFadeInAnimationVariant = {
         opacity: 1,
         y: 0,
         transition: {
-            delay: index * 0.5
+            delay: index * 1
+        }
+    })
+};
+
+export const pictureFadeInAnimationVariant = {
+    initial: {
+        opacity: 0,
+        scale: 0,
+    },
+    animate: (index) => ({
+        opacity: 1,
+        scale: 1,
+        transition: {
+            type: "tween",
+            duration: 0.4,
         }
     })
 };

@@ -29,7 +29,6 @@
         0 0 21px whitesmoke,
         0 0 32px whitesmoke,
         0 0 43px whitesmoke;
-    transition: all 0.5s ease-in-out;
     animation: flicker 0.5s ease-in-out infinite alternate;
 }
 
@@ -77,6 +76,11 @@
     text-shadow:
         0 0 7px whitesmoke;
     opacity: 0.9;
+    z-index: 1;
+}
+
+.learn-more {
+    z-index: 1;
 }
 
 .button {

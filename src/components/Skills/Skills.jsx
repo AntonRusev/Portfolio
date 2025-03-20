@@ -1,7 +1,15 @@
+import { motion } from 'framer-motion';
+
 import { useSectionInView } from '../../lib/hooks';
+import { skills } from '../../lib/data';
+import {
+    backgroundFadeInAnimationVariant,
+    skillsFadeInAnimationVariant,
+    textFadeInAnimationVariant
+} from '../../lib/animations';
+
 import css from './Skills.module.css';
 
-import { skills } from '../../lib/data';
 
 export const Toolbox = () => {
     const { ref } = useSectionInView("Skills", 0.75); // Ref for nav bar highlight(custom hook)
@@ -28,22 +36,51 @@ export const Toolbox = () => {
             className={css.skills}
         >
             {/* Background */}
-            <div className={css.background}></div>
+            {/* Framer Motion animated element */}
+            <motion.div
+                className={css.background}
+                variants={backgroundFadeInAnimationVariant}
+                initial="initial"
+                whileInView="animate"
+                viewport={{
+                    once: true
+                }}
+            >
+            </motion.div>
 
-            {/* Heading */}
-            <p className={css.subtitle}>Some of the tools and technologies that I've used in my projects:</p>
+            {/* Description */}
+            {/* Framer Motion animated element */}
+            <motion.p
+                className={css.subtitle}
+                variants={textFadeInAnimationVariant}
+                initial="initial"
+                whileInView="animate"
+                viewport={{
+                    once: true
+                }}
+            >
+                Some of the tools and technologies that I've used in my projects:
+            </motion.p>
 
             {/* Pyramid */}
             <div>
                 {rows.map((row, i) => (
                     <ul key={i} className={css['pyramid-row']}>
+                        {/* Framer Motion animated elements */}
                         {row.map((skill, index) => (
-                            <li
+                            <motion.li
                                 key={skill}
                                 className={css.tool}
+                                variants={skillsFadeInAnimationVariant}
+                                initial="initial"
+                                whileInView="animate"
+                                viewport={{
+                                    once: true
+                                }}
+                                custom={index}
                             >
                                 {skill}
-                            </li>
+                            </motion.li>
                         ))}
                     </ul>
                 ))}
