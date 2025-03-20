@@ -2,6 +2,7 @@ import { useSectionInView } from '../../lib/hooks';
 
 import { Card } from '../Card/Card';
 import Carousel from '../Carousel/Carousel';
+import { SectionTitle } from '../SectionTitle/SectionTitle';
 
 import css from './Projects.module.css';
 
@@ -18,7 +19,7 @@ export const Projects = () => {
             {/* <div className={css.background}></div> */}
 
             {/* Title */}
-            <h2 id="my-projects" className={css.title}>PROJECTS</h2>
+            <SectionTitle title="PROJECTS" />
 
             {/* Carousel */}
             <div className={css.content}>

@@ -1,11 +1,12 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 
+import { SectionTitle } from '../SectionTitle/SectionTitle';
+
 import { useSectionInView } from '../../lib/hooks';
 import {
     backgroundFadeInAnimationVariant,
     buttonFadeInAnimationVariant,
-    titleFadeInAnimationVariant,
     textFadeInAnimationVariant,
     pictureFadeInAnimationVariant
 } from '../../lib/animations';
@@ -33,18 +34,7 @@ export const About = () => {
             </motion.div>
 
             {/* Title */}
-            {/* Framer Motion animated element */}
-            <motion.h2
-                className={css.title}
-                variants={titleFadeInAnimationVariant}
-                initial="initial"
-                whileInView="animate"
-                viewport={{
-                    once: true
-                }}
-            >
-                ABOUT
-            </motion.h2>
+            <SectionTitle title="ABOUT" />
 
             {/* Description */}
             {/* Framer Motion animated element */}

@@ -2,10 +2,15 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 
 import { Form } from '../Form/Form';
+import { SectionTitle } from '../SectionTitle/SectionTitle';
 
 import { useSectionInView } from '../../lib/hooks';
 import {
     backgroundFadeInAnimationVariant,
+    linkCenterFadeInAnimationVariant,
+    linkLeftFadeInAnimationVariant,
+    linkRightFadeInAnimationVariant,
+    textFadeInAnimationVariant,
 } from '../../lib/animations';
 
 
@@ -32,7 +37,13 @@ export const Contact = () => {
             </motion.div>
 
             {/* Title */}
-            <h2 id="contact-me" className={css.title}>CONTACT</h2>
+            {/* Framer Motion animated element */}
+            <div style={{
+                marginTop: "12rem",
+                marginBottom: "1rem",
+            }}>
+                <SectionTitle title="CONTACT" />
+            </div>
 
             <div className={css.content}>
                 {/* FORM */}
@@ -44,12 +55,52 @@ export const Contact = () => {
 
                 {/* Links */}
                 <div className={css['social-media']}>
-                    <p><Link to="https://github.com/AntonRusev" target="_blank"><i className={`${css.github} fa-brands fa-github`}></i></Link></p>
-                    <p><Link to="https://www.linkedin.com/in/anton-rusev-9861a5277/" target="_blank"><i className={`${css.linkedin} fa-brands fa-linkedin`}></i></Link></p>                </div>
+                    {/* GitHub */}
+                    {/* Framer Motion animated element */}
+                    <motion.p
+                        variants={linkLeftFadeInAnimationVariant}
+                        initial="initial"
+                        whileInView="animate"
+                        viewport={{ once: true }}
+                    >
+                        <Link to="https://github.com/AntonRusev" target="_blank"><i className={`${css.github} fa-brands fa-github`}></i></Link>
+                    </motion.p>
+
+                    {/* PDF */}
+                    {/* Framer Motion animated element */}
+                    <motion.p
+                        variants={linkCenterFadeInAnimationVariant}
+                        initial="initial"
+                        whileInView="animate"
+                        viewport={{ once: true }}
+                    >
+                        <Link to="https://www.linkedin.com/in/anton-rusev-9861a5277/" target="_blank"><i className={`${css.pdf} fa-solid fa-file-pdf`}></i></Link>
+                    </motion.p>
+
+                    {/* LinkedIn */}
+                    {/* Framer Motion animated element */}
+                    <motion.p
+                        variants={linkRightFadeInAnimationVariant}
+                        initial="initial"
+                        whileInView="animate"
+                        viewport={{ once: true }}
+                    >
+                        <Link to="https://www.linkedin.com/in/anton-rusev-9861a5277/" target="_blank"><i className={`${css.linkedin} fa-brands fa-linkedin`}></i></Link>
+                    </motion.p>
+                </div>
             </div>
 
             {/* Signature */}
-            <p className={css['made-by']}>Designed by Anton Rusev. Years 2023-2025.</p>
-        </section>
+            {/* Framer Motion animated element */}
+            <motion.p
+                className={css['made-by']}
+                variants={textFadeInAnimationVariant}
+                initial="initial"
+                whileInView="animate"
+                viewport={{ once: true }}
+            >
+                Designed by Anton Rusev. Years 2023-2025.
+            </motion.p>
+        </section >
     );
 };

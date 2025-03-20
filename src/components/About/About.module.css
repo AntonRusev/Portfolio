@@ -16,30 +16,6 @@
     min-height: 100vh;
 }
 
-.title {
-    letter-spacing: 2px;
-    font-size: 1.3rem;
-    color: whitesmoke;
-    font-weight: 900;
-    text-shadow:
-        0 0 7px whitesmoke,
-        0 0 10px whitesmoke,
-        0 0 21px whitesmoke,
-        0 0 32px whitesmoke,
-        0 0 43px whitesmoke;
-    animation: flicker 0.5s ease-in-out infinite alternate;
-}
-
-@keyframes flicker {
-    0% {
-        opacity: 0.5;
-    }
-
-    100% {
-        opacity: 1;
-    }
-}
-
 .content {
     display: flex;
     flex-direction: column-reverse;

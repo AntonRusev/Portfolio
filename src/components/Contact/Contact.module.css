@@ -17,36 +17,6 @@
     min-height: 100vh;
 }
 
-
-.title {
-    font-size: 1.3rem;
-    margin-top: 12rem;
-    margin-bottom: 1rem;
-
-    letter-spacing: 2px;
-    font-size: 1.3rem;
-    color: whitesmoke;
-    font-weight: 900;
-    text-shadow:
-        0 0 7px whitesmoke,
-        0 0 10px whitesmoke,
-        0 0 21px whitesmoke,
-        0 0 32px whitesmoke,
-        0 0 43px whitesmoke;
-    transition: all 0.5s ease-in-out;
-    animation: flicker 0.5s ease-in-out infinite alternate;
-}
-
-@keyframes flicker {
-    0% {
-        opacity: 0.5;
-    }
-
-    100% {
-        opacity: 1;
-    }
-}
-
 .content {
     display: flex;
     flex-direction: column;
@@ -131,7 +101,7 @@
 }
 
 .linkedin,
-.facebook,
+.pdf,
 .github {
     transition: all 600ms ease-in-out;
     cursor: pointer;
@@ -144,8 +114,8 @@
     opacity: 1;
 }
 
-.facebook:hover {
-    color: #4867aa;
+.pdf:hover {
+    color: #E53935;
     transform: scale(1.2);
     opacity: 1;
 }

@@ -3,11 +3,11 @@
 export const buttonFadeInAnimationVariant = {
     initial: {
         opacity: 0,
-        x: 150,
+        y: 50,
     },
     animate: () => ({
         opacity: 1,
-        x: 0,
+        y: 0,
         transition: {
             delay: 0.5
         }
@@ -17,11 +17,11 @@ export const buttonFadeInAnimationVariant = {
 export const titleFadeInAnimationVariant = {
     initial: {
         opacity: 0,
-        x: -150,
+        y: -50,
     },
     animate: () => ({
         opacity: 1,
-        x: 0,
+        y: 0,
         transition: {
             delay: 0.5
         }
@@ -153,6 +153,55 @@ export const inputLeftFadeInAnimationVariant = {
     animate: () => ({
         opacity: 1,
         x: 0,
+        transition: {
+            type: "tween",
+            duration: 1.2,
+        }
+    })
+};
+
+export const linkLeftFadeInAnimationVariant = {
+    initial: {
+        opacity: 0,
+        x: -100,
+        y: 100,
+    },
+    animate: () => ({
+        opacity: 1,
+        x: 0,
+        y: 0,
+        transition: {
+            type: "tween",
+            duration: 1.2,
+        }
+    })
+};
+
+export const linkRightFadeInAnimationVariant = {
+    initial: {
+        opacity: 0,
+        x: 100,
+        y: 100,
+    },
+    animate: () => ({
+        opacity: 1,
+        x: 0,
+        y: 0,
+        transition: {
+            type: "tween",
+            duration: 1.2,
+        }
+    })
+};
+
+export const linkCenterFadeInAnimationVariant = {
+    initial: {
+        opacity: 0,
+        y: 100,
+    },
+    animate: () => ({
+        opacity: 1,
+        y: 0,
         transition: {
             type: "tween",
             duration: 1.2,

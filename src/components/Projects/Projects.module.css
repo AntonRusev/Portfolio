@@ -23,33 +23,6 @@
     align-items: center;
 }
 
-.title {
-    color: black;
-    font-size: 1.3rem;
-    margin-top: -8rem;
-    letter-spacing: 2px;
-    font-size: 1.3rem;
-    color: whitesmoke;
-    font-weight: 900;
-    text-shadow:
-        0 0 7px whitesmoke,
-        0 0 10px whitesmoke,
-        0 0 21px whitesmoke,
-        0 0 32px whitesmoke,
-        0 0 43px whitesmoke;
-    transition: all 0.5s ease-in-out;
-    animation: flicker 0.5s ease-in-out infinite alternate;
-}
-
-@keyframes flicker {
-    0% {
-        opacity: 0.5;
-    }
-
-    100% {
-        opacity: 1;
-    }
-}
 /* MEDIA QUERIES FOR RESPONSIVE DESIGN */
 
 @media screen and (min-width: 600px) {
