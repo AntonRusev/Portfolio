@@ -120,12 +120,42 @@ export const pictureFadeInAnimationVariant = {
         opacity: 0,
         scale: 0,
     },
-    animate: (index) => ({
+    animate: () => ({
         opacity: 1,
         scale: 1,
         transition: {
             type: "tween",
             duration: 0.4,
+        }
+    })
+};
+
+export const inputRightFadeInAnimationVariant = {
+    initial: {
+        opacity: 0,
+        x: 100,
+    },
+    animate: () => ({
+        opacity: 1,
+        x: 0,
+        transition: {
+            type: "tween",
+            duration: 1.2,
+        }
+    })
+};
+
+export const inputLeftFadeInAnimationVariant = {
+    initial: {
+        opacity: 0,
+        x: -100,
+    },
+    animate: () => ({
+        opacity: 1,
+        x: 0,
+        transition: {
+            type: "tween",
+            duration: 1.2,
         }
     })
 };

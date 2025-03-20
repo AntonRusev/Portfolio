@@ -57,6 +57,7 @@ export const About = () => {
                     viewport={{
                         once: true
                     }}
+                    index={1}
                 >
                     <p>
                         I enjoy the process of creating new things, brainstorming different ways to improve parts of already existing projects, and all the challenges that go hand in hand with all that. Making progress, after being stuck on a particular problem, is one of the most <span className={css.demo}>satisfying</span> feelings to me.

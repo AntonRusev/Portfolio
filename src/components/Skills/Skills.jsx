@@ -58,6 +58,7 @@ export const Toolbox = () => {
                 viewport={{
                     once: true
                 }}
+                index={1}
             >
                 Some of the tools and technologies that I've used in my projects:
             </motion.p>
