@@ -4,7 +4,7 @@
     flex-direction: column;
     justify-content: flex-start;
     align-items: center;
-    background: rgb(34, 193, 195);
+    /* background: rgb(34, 193, 195); */
     background: linear-gradient(0deg, rgba(34, 193, 195, 1) 0%, rgba(14, 23, 36, 0.8112969871542367) 90%);
     color: #03e9f4;
     height: 100vh;
@@ -12,12 +12,12 @@
     padding-top: 10rem;
 }
 
-.greet {
+/* .greet {
     display: flex;
     flex-direction: column;
     justify-content: center;
     margin-top: 12rem;
-}
+} */
 
 .greet-text {
     text-align: end;

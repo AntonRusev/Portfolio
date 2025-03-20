@@ -1,4 +1,10 @@
+import { motion } from 'framer-motion';
+
 import { useSectionInView } from '../../lib/hooks';
+import { introLines } from '../../lib/data';
+import { listFadeInAnimationVariant,
+    backgroundFadeInAnimationVariant
+ } from '../../lib/animations';
 
 import css from './Intro.module.css';
 
@@ -6,17 +12,36 @@ export const Intro = () => {
     const { ref } = useSectionInView("Intro", 0.75); // Ref for nav bar highlight(custom hook)
 
     return (
-        <section
+        <motion.section
             id="intro"
             ref={ref}
             className={css.intro}
-        >
+            variants={backgroundFadeInAnimationVariant}
+            initial="initial"
+            whileInView="animate"
+            viewport={{
+                once: true
+            }}
+        > {/* Framer Motion animated element */}
+
             <div className={css.greet}>
-                <p className={css['greet-text']}>Hello, I'm Anton!</p>
-                <p className={css['greet-text']}>An ever curious </p>
-                <p className={css['greet-text']}>software engineering enthusiast,</p>
-                <p className={css['greet-text']}>aspiring to be a Front-End developer.</p>
+                {/* Framer Motion animated element */}
+                {introLines.map((line, index) => (
+                    <motion.p
+                        key={index}
+                        className={css['greet-text']}
+                        variants={listFadeInAnimationVariant}
+                        initial="initial"
+                        whileInView="animate"
+                        viewport={{
+                            once: true
+                        }}
+                        custom={index}
+                    >
+                        {line}
+                    </motion.p>
+                ))}
             </div>
-        </section>
+        </motion.section >
     );
 };

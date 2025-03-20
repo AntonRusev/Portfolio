@@ -88,7 +88,7 @@
 }
 
 button {
-  background: rgba(0, 0, 0, 0.8);
+  background: rgba(0, 0, 0, 0.9);
   color: white;
   border: none;
   padding: 10px;
@@ -101,16 +101,13 @@ button {
   position: absolute;
   top: 50%;
   left: calc(30% - 30.25px);
-  /* transform: translateY(-50%); */
   display: flex;
   align-items: center;
   box-shadow: 0 0 10px 0 whitesmoke inset, 0 0 10px 4px whitesmoke;
-  /* opacity: 0.5; */
   z-index: 5;
 }
 
 .slider-btns button:hover {
-  /* transform: scale(1.05); */
   opacity: 0.8;
 }
 

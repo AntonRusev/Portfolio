@@ -1,10 +1,12 @@
 import { useEffect, useState } from "react";
 import { HashLink } from "react-router-hash-link";
+import { motion } from 'framer-motion';
 import { AiFillCloseSquare } from "react-icons/ai";
 import { AiOutlineMenu } from "react-icons/ai";
 
 import { useActiveSectionContext } from "../../context/ActiveSectionContext";
 import { links } from "../../lib/data";
+import { desktopNavFadeInAnimationVariant } from "../../lib/animations";
 
 import css from './Nav.module.css';
 
@@ -61,7 +63,16 @@ export const Nav = () => {
 
             {/* Big screen */}
             <nav className={css["nav-big-screen"]}>
-                <ul className={css.list}>
+                {/* Framer Motion animated element */}
+                <motion.ul
+                    className={css.list}
+                    variants={desktopNavFadeInAnimationVariant}
+                    initial="initial"
+                    whileInView="animate"
+                    viewport={{
+                        once: true
+                    }}
+                >
                     {links.map((link, index) => (
                         <li
                             className={activeSection === link.name
@@ -76,7 +87,7 @@ export const Nav = () => {
                             </HashLink>
                         </li>
                     ))}
-                </ul>
+                </motion.ul>
             </nav>
         </>
     );

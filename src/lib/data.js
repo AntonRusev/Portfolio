@@ -27,6 +27,14 @@ export const links = [
     },
   ];
 
+  // List of lines for the intro section
+  export const introLines = [
+    "Hello, I'm Anton!",
+    "An ever curious",
+    "software engineering enthusiast,",
+    "aspiring to be a Front-End developer.",
+  ];
+
   // List of projects for the carousel
   export const projects = [
     {
