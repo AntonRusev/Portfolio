@@ -6,7 +6,7 @@ import ActiveSectionContextProvider from './context/ActiveSectionContext';
 
 import { Nav } from './components/Nav/Nav';
 import { Home } from './components/Home/Home';
-import { Background } from './components/Background/Background';
+import { Parallax } from './components/Parallax/Parallax';
 import { Calculator } from './components/Calculator/Calculator';
 import { Choreminder } from './components/Choreminder/Choreminder';
 import { Info } from './components/Info/Info';
@@ -21,7 +21,7 @@ function App() {
                 <Nav />
                 <div className="parallax">
                     <div className='layer parallax-back'>
-                        <Background />
+                        <Parallax />
                     </div>
 
                     <div className=' layer paralax-base'>

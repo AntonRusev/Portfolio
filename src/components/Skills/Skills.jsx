@@ -9,6 +9,7 @@ import {
 } from '../../lib/animations';
 
 import css from './Skills.module.css';
+import { SectionBackground } from '../SectionBackground/SectionBackground';
 
 
 export const Toolbox = () => {
@@ -29,6 +30,13 @@ export const Toolbox = () => {
         rows.push(rowOfSkills);
     };
 
+    // Custom background style for the Skills section
+    const backgroundStyle = {
+        maxWidth: "102rem",
+        clipPath: "polygon(0% 0%, 0% 100%, 10% 100%, 10% 10%, 90% 10%, 90% 90%, 10% 90%, 0% 100%, 100% 100%, 100% 0%)",
+        backgroundImage: "linear-gradient(89.7deg, rgba(255, 17, 17, 0.61) 13%, rgba(255, 183, 27, 0.31) 100.1%)",
+    };
+
     return (
         <section
             id="skills"
@@ -36,17 +44,7 @@ export const Toolbox = () => {
             className={css.skills}
         >
             {/* Background */}
-            {/* Framer Motion animated element */}
-            <motion.div
-                className={css.background}
-                variants={backgroundFadeInAnimationVariant}
-                initial="initial"
-                whileInView="animate"
-                viewport={{
-                    once: true
-                }}
-            >
-            </motion.div>
+            <SectionBackground backgroundStyle={backgroundStyle} />
 
             {/* Description */}
             {/* Framer Motion animated element */}

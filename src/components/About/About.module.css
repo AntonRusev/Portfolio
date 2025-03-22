@@ -7,15 +7,6 @@
     min-height: 100vh;
 }
 
-.background {
-    position: absolute;
-    width: 100%;
-    max-width: 102rem;
-    clip-path: polygon(0 0, 75% 0, 100% 51%, 100% 100%, 70% 100%, 23% 100%, 16% 84%, 0 50%);
-    background: linear-gradient(to right bottom, hsl(236, 50%, 50%, 0.61), hsl(195, 50%, 50%, 0.6112969871542367));
-    min-height: 100vh;
-}
-
 .content {
     display: flex;
     flex-direction: column-reverse;

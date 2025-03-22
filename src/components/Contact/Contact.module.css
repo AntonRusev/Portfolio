@@ -1,3 +1,7 @@
+section div, section p {
+    z-index: 2;
+}
+
 .contact {
     position: relative;
     display: flex;
@@ -5,15 +9,6 @@
     justify-content: center;
     align-items: center;
     margin-bottom: 0;
-    min-height: 100vh;
-}
-
-.background {
-    position: absolute;
-    width: 100%;
-    clip-path: polygon(0 0, 100% 40%, 100% 100%, 18% 100%, 0 100%);
-    background: rgb(194, 11, 205);
-    background: linear-gradient(180deg, rgba(194, 11, 205, 1) 0%, rgba(41, 17, 65, 0.6112969871542367) 80%);
     min-height: 100vh;
 }
 

@@ -1,11 +1,11 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 
+import { SectionBackground } from '../SectionBackground/SectionBackground';
 import { SectionTitle } from '../SectionTitle/SectionTitle';
 
 import { useSectionInView } from '../../lib/hooks';
 import {
-    backgroundFadeInAnimationVariant,
     buttonFadeInAnimationVariant,
     textFadeInAnimationVariant,
     pictureFadeInAnimationVariant
@@ -16,6 +16,13 @@ import css from './About.module.css';
 export const About = () => {
     const { ref } = useSectionInView("About", 0.75); // Ref for nav bar highlight(custom hook)
 
+    // Custom background style for the About section
+    const backgroundStyle = {
+        maxWidth: "102rem",
+        clipPath: "polygon(0 0, 75% 0, 100% 51%, 100% 100%, 70% 100%, 23% 100%, 16% 84%, 0 50%)",
+        backgroundImage: "linear-gradient(to right bottom, hsl(236, 50%, 50%, 0.61), hsl(195, 50%, 50%, 0.611))",
+    };
+
     return (
         <section
             id='about'
@@ -23,15 +30,7 @@ export const About = () => {
             className={css.about}
         >
             {/* Background */}
-            {/* Framer Motion animated element */}
-            <motion.div
-                className={css.background}
-                variants={backgroundFadeInAnimationVariant}
-                initial="initial"
-                whileInView="animate"
-                viewport={{ once: true }}
-            >
-            </motion.div>
+            <SectionBackground backgroundStyle={backgroundStyle} />
 
             {/* Title */}
             <SectionTitle title="ABOUT" />

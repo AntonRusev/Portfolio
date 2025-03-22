@@ -1,8 +1,8 @@
-import css from './Background.module.css';
+import css from './Parallax.module.css';
 
-export const Background = () => {
+export const Parallax = () => {
     return (
-        <div id={css.background}>
+        <div id={css.parallax}>
             <div className={css.stars}></div>
             <div className={css.twinkling}></div>
         </div>
