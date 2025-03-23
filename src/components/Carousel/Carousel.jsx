@@ -1,6 +1,15 @@
 import { useState, useEffect } from "react";
+import { motion, AnimatePresence } from 'framer-motion';
 
 import { projects } from "../../lib/data";
+import {
+    carouselFadeInAnimationVariant,
+    projectDescriptionFadeInAnimationVariant,
+    projectImageFadeInAnimationVariant,
+    projectTitleFadeInAnimationVariant,
+    projectViewCodeLinkFadeInAnimationVariant,
+    projectViewProjectLinkFadeInAnimationVariant
+} from "../../lib/animations";
 
 import css from "./Carousel.module.css";
 
@@ -31,31 +40,101 @@ const Carousel = () => {
         <div className={css.carousel}>
             <div className={css.info}>
                 {/* Title */}
-                <p className={css.title}>
-                    {projects[currentIndex].title}
-                </p>
-                {/* Description */}
-                <p className={css.description}>
-                    {projects[currentIndex].description}
-                </p>
+                {/* Framer Motion animated element */}
+                <AnimatePresence mode="wait">
+                    <motion.p
+                        key={currentIndex}
+                        className={css.title}
+                        variants={projectTitleFadeInAnimationVariant}
+                        initial="initial"
+                        animate="animate"
+                        exit="exit"
+                    >
+                        {projects[currentIndex].title}
+                    </motion.p>
+                </AnimatePresence>
 
-                <div className={css.links}>
-                    {/* "View Code" Link */}
-                    <a href={projects[currentIndex].code} target="_blank" rel="noreferrer">
-                        <button className={css["code-btn"]}>View Code</button>
-                    </a>
-                    {/* "View Project" Link */}
-                    <a href={projects[currentIndex].link} target="_blank" rel="noreferrer">
-                        <button className={css["link-btn"]}>View Project</button>
-                    </a>
-                </div>
+                {/* Description */}
+                {/* Framer Motion animated element */}
+                <AnimatePresence mode="wait">
+                    <motion.p
+                        key={currentIndex}
+                        className={css.description}
+                        variants={projectDescriptionFadeInAnimationVariant}
+                        initial="initial"
+                        animate="animate"
+                        exit="exit"
+                    >
+                        {projects[currentIndex].description}
+                    </motion.p>
+                </AnimatePresence>
             </div>
+
             {/* Image */}
             <div className={css.image}>
-                <img src={projects[currentIndex].pictureTwo} alt={projects[currentIndex].title} />
+                {/* Framer Motion animated element */}
+                <AnimatePresence mode="wait">
+                    <motion.img
+                        key={currentIndex}
+                        src={projects[currentIndex].image}
+                        alt={projects[currentIndex].title}
+                        variants={projectImageFadeInAnimationVariant}
+                        initial="initial"
+                        animate="animate"
+                        exit="exit"
+                    />
+                </AnimatePresence>
             </div>
 
+            {/* Badges */}
+            {/* TODO */}
 
+            {/* Links */}
+            <div className={css.links}>
+                {/* "View Code" Link */}
+                <a
+                    href={projects[currentIndex].code}
+                    target="_blank"
+                    rel="noreferrer"
+                >
+                    {/* Framer Motion animated element */}
+                    <AnimatePresence mode="wait">
+                        <motion.button
+                            className={css["code-btn"]}
+                            key={currentIndex}
+                            variants={projectViewCodeLinkFadeInAnimationVariant}
+                            initial="initial"
+                            animate="animate"
+                            exit="exit"
+                        >
+                            View Code
+                        </motion.button>
+                    </AnimatePresence>
+                </a>
+
+                {/* "View Project" Link */}
+                <a
+                    href={projects[currentIndex].link}
+                    target="_blank"
+                    rel="noreferrer"
+                >
+                    {/* Framer Motion animated element */}
+                    <AnimatePresence mode="wait">
+                        <motion.button
+                            className={css["link-btn"]}
+                            key={currentIndex}
+                            variants={projectViewProjectLinkFadeInAnimationVariant}
+                            initial="initial"
+                            animate="animate"
+                            exit="exit"
+                        >
+                            View Project
+                        </motion.button>
+                    </AnimatePresence>
+                </a>
+            </div>
+
+            {/* Slide Buttons */}
             <div className={css["slider-btns"]}>
                 {/* "Previous" SLIDE BUTTON */}
                 <button className={css.prev} onClick={prevSlide}>&#10094;</button>

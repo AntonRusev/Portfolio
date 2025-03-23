@@ -36,8 +36,8 @@ export const About = () => {
             <SectionTitle title="ABOUT" />
 
             {/* Description */}
-            {/* Framer Motion animated element */}
             <div className={css.content}>
+                {/* Framer Motion animated element */}
                 <motion.div
                     className={css['info-short']}
                     variants={textFadeInAnimationVariant}
