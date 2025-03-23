@@ -28,13 +28,14 @@ const Carousel = () => {
 
     // Auto-slide functionality
     useEffect(() => {
-        const interval = setInterval(() => {
-            nextSlide();
-        }, 3000);
+        // const interval = setInterval(() => {
+        //     nextSlide();
+        // }, 3000);
 
         // Restart interval when slide changes
-        return () => clearInterval(interval);
+        // return () => clearInterval(interval);
     }, [currentIndex]);
+    console.log(projects[currentIndex].badges)
 
     return (
         <div className={css.carousel}>
@@ -87,7 +88,13 @@ const Carousel = () => {
             </div>
 
             {/* Badges */}
-            {/* TODO */}
+            <ul className={css.list}>
+                {projects[currentIndex].badges.map((badge, index) => (
+                    <li key={index}>
+                        {badge}
+                    </li>
+                ))}
+            </ul>
 
             {/* Links */}
             <div className={css.links}>
